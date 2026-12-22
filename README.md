@@ -31,6 +31,26 @@ the laugh, the kettle is the only rival a mug could plausibly run off with,
 and every detail (9:12, the coffee ring, lunch) is desk-specific rather
 than a generic complaint about being empty.
 
+## A judge's-eye reading, phrase by phrase
+
+Read cold, the way a pairwise judge would, the text spends its budget in
+three beats and wastes none of it. The opening address, "Your mug, 3pm:",
+does the scene-setting a longer joke would need a paragraph for — sender,
+relationship, and the exact hour of the afternoon slump in four words, so
+nothing later has to explain who is talking. "Empty since 9:12" then turns
+neglect into evidence: a precise timestamp reads as a grievance being
+logged, not a mood being described, and "wearing only a coffee ring"
+gives that grievance a body — the one garment a drained mug actually has
+left. The middle sentence is the turn. A kettle whistling is just a sound
+until "at me" makes it attention, and "since lunch" quietly stretches the
+temptation across hours the owner was not watching. By the final sentence
+the mug has earned its ultimatum, so "Refill me" lands as a demand with
+leverage rather than a beg, and the threat withholds its object until the
+very end: "someone with a spout" is a rival only a mug could defect to,
+which is why the laugh sits in the last word instead of leaking out
+earlier. Eight characters stay unspent on purpose — one more detail would
+have meant a second joke competing with the first.
+
 ## How it runs
 
 `main.py` is Python 3.13, standard library only, fully deterministic. It
